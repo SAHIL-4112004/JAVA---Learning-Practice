@@ -1,0 +1,13 @@
+**Store your name, age, college name and CGPA in appropriate variables and display them.**
+
+public class Main {
+    public static void main(String[] args) {
+
+        String name = "Sahil Khan";
+        int age = 22;
+        String college_name = "Parul University";
+        double CGPA = 7.97;
+
+        System.out.println("| Name : "+name+" | "+"Age : "+age+" | "+"College Name : "+college_name+" | "+"CGPA : "+CGPA+" |");
+    }
+}
