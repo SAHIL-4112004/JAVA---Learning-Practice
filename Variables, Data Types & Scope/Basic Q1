@@ -1,0 +1,24 @@
+//Declare variables of all primitive data types and print their values.
+
+public class Main {
+    public static void main(String[] args) {
+
+        byte b = 100;
+        short s = 1000;
+        int i = 10;
+        long l = 100000000;
+        float f = 1;
+        double d = 1.1;
+        boolean bl = true;
+        char c = 'c';
+
+        System.out.println(b);
+        System.out.println(s);
+        System.out.println(i);
+        System.out.println(l);
+        System.out.println(f);
+        System.out.println(d);
+        System.out.println(bl);
+        System.out.println(c);
+    }
+}
