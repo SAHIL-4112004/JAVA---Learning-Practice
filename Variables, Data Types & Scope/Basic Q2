@@ -1,4 +1,4 @@
-**Store your name, age, college name and CGPA in appropriate variables and display them.**
+##Store your name, age, college name and CGPA in appropriate variables and display them.
 
 public class Main {
     public static void main(String[] args) {
