@@ -13,7 +13,7 @@ This repository documents my Java coding journey through hands-on practice, logi
 ## 📚 Topics & Progress
 
 | # | Topic | Questions | 
-|---|---|---:|---|
+|---|---|---:|
 | 01 | Variables, Data Types & Scope | 15 | 
 | 02 | Type Casting | 15 | 
 | 03 | Strings & String Methods | 30 | 
