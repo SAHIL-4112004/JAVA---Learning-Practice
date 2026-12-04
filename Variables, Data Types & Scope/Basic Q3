@@ -1,0 +1,17 @@
+##Calculate the total marks and percentage of five subjects.
+
+public class Main {
+    public static void main(String[] args) {
+
+        int Subject_first_marks = 95;
+        int Subject_second_marks = 90;
+        int Subject_third_marks = 87;
+        int Subject_fourth_marks = 100;
+        int Subject_fifth_marks = 80;
+
+        int totalMarks = Subject_first_marks + Subject_second_marks + Subject_third_marks + Subject_fourth_marks + Subject_fifth_marks ;
+        float percentage = (totalMarks/500.0f) * 100;
+
+        System.out.println("Total_Percentage_Student_Got : "+percentage);
+    }
+}
