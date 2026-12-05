@@ -1,0 +1,22 @@
+##Calculate the area and perimeter of a rectangle using variables.
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter length of rectangle : ");
+        int l = sc.nextInt();
+        System.out.print("Enter width of rectangle : ");
+        int w = sc.nextInt();
+
+        int area = l * w;
+        int perimeter = 2 * (l+w);
+
+        System.out.println("Area : "+area+" | "+"Perimeter : "+perimeter);
+    }
+}
+
+Output:-
+Enter length of rectangle : 10
+Enter width of rectangle : 5
+Area : 50 | Perimeter : 30
