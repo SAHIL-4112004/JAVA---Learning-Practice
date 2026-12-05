@@ -1,0 +1,29 @@
+//Swap two numbers without using a third variable.
+
+public class Main {
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter first number : ");
+        int a = sc.nextInt();
+        System.out.print("Enter second number : ");
+        int b = sc.nextInt();
+
+        int oa = a;
+        int ob = b;
+        b = b+a;
+        a = b-a;
+        b = b-a;
+
+        System.out.println("Original Number : "+oa+" | "+ob);
+        System.out.println("After Swapping Number : "+a+" | "+b);
+
+
+    }
+}
+
+Output:-
+Enter first number : 2
+Enter second number : 3
+Original Number : 2 | 3
+After Swapping Number : 3 | 2
