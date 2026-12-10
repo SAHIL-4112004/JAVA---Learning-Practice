@@ -1,0 +1,26 @@
+##Write a program demonstrating variable shadowing between local and instance variables.
+
+public class Main {
+
+    int number = 20;
+
+    void display(){
+        int number = 50;
+
+        System.out.println("Local Variable : "+number);
+        System.out.println("Instance Variable : "+this.number);
+    }
+
+
+    public static void main(String[] args) {
+
+        Main obj = new Main();
+
+        obj.display();
+
+    }
+}
+
+Output :- 
+Local Variable : 50
+Instance Variable : 20
