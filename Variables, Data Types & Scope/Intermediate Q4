@@ -1,0 +1,68 @@
+##Create a class where multiple objects have different instance values but share a static variable.
+
+public class Main {
+
+    //Instance variable
+    int instanceVar = 20;
+
+    //Static variable
+    static int staticVar = 30;
+
+    void display(){
+        int localVar = 40;
+
+        System.out.println("Local Variable : "+ localVar);
+        System.out.println("Instance Variable : "+ instanceVar);
+        System.out.println("Static Variable : "+ staticVar);
+    }
+
+    public static void main(String[] args) {
+        Scanner sc = new Scanner(System.in);
+
+        Main obj1 = new Main();
+        Main obj2 = new Main();
+
+        System.out.println("Object 1 : ");
+        obj1.display();
+
+        System.out.println("\nObject 2 : ");
+        obj2.display();
+
+        Main.staticVar = 50;
+        obj1.instanceVar = 120;
+        obj2.instanceVar = 130;
+
+        System.out.println("Object 1 : ");
+        obj1.display();
+
+        System.out.println("\nObject 2 : ");
+        obj2.display();
+
+        System.out.println("\nAfter changing static variable:");
+        System.out.println("Static Variable: " + Main.staticVar);
+
+    }
+}
+
+Output:- 
+Object 1 : 
+Local Variable : 40
+Instance Variable : 20
+Static Variable : 30
+
+Object 2 : 
+Local Variable : 40
+Instance Variable : 20
+Static Variable : 30
+Object 1 : 
+Local Variable : 40
+Instance Variable : 120
+Static Variable : 50
+
+Object 2 : 
+Local Variable : 40
+Instance Variable : 130
+Static Variable : 50
+
+After changing static variable:
+Static Variable: 50
