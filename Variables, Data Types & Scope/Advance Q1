@@ -1,0 +1,52 @@
+##Create a class with static and instance counters. Track how many objects have been created
+
+public class Main {
+    static int objCount = 0;
+
+    int instanceCount = 0;
+
+    Main(){
+        objCount++;
+        instanceCount++;
+
+        System.out.println("Object Created");
+    }
+
+    void display() {
+        System.out.println("Instance Count: " + instanceCount);
+        System.out.println("Total Objects Created: " + objCount);
+    }
+
+    public static void main(String[] args) {
+//        Scanner sc = new Scanner(System.in);
+        Main obj1 = new Main();
+        Main obj2 = new Main();
+        Main obj3 = new Main();
+
+        System.out.println("\nObject 1:");
+        obj1.display();
+
+        System.out.println("\nObject 2:");
+        obj2.display();
+
+        System.out.println("\nObject 3:");
+        obj3.display();
+    }
+}
+
+Output:-
+Object Created
+Object Created
+Object Created
+
+Object 1:
+Instance Count: 1
+Total Objects Created: 3
+
+Object 2:
+Instance Count: 1
+Total Objects Created: 3
+
+Object 3:
+Instance Count: 1
+Total Objects Created: 3
