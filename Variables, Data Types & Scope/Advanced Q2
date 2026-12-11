@@ -1,0 +1,25 @@
+##Create two methods that use variables with the same name but different scopes.
+
+public class Main {
+
+    int var = 20;
+
+    void display(){
+        int var = 30;
+
+        System.out.println("Local Variable : "+ var);
+        System.out.println("Instance variable : "+ this.var);
+    }
+
+    public static void main(String[] args) {
+//      Scanner sc = new Scanner(System.in);
+
+        Main obj = new Main();
+        obj.display();
+
+    }
+}
+
+Output:-
+Local Variable : 30
+Instance variable : 20
