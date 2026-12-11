@@ -1,0 +1,96 @@
+##Create a program demonstrating variable initialization and default values for class fields.
+
+class Student {
+
+    // Student details
+    int rollNo;
+    String name;
+    int age;
+    char grade;
+    double percentage;
+    boolean isPassed;
+
+    // Method to display student details
+    void display() {
+
+        System.out.println("Roll No: " + rollNo);
+        System.out.println("Name: " + name);
+        System.out.println("Age: " + age);
+        System.out.println("Grade: " + grade);
+        System.out.println("Percentage: " + percentage);
+        System.out.println("Passed: " + isPassed);
+
+        System.out.println("-------------------------");
+    }
+}
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        // Creating first student object
+        Student s1 = new Student();
+
+        s1.rollNo = 101;
+        s1.name = "Sahil";
+        s1.age = 20;
+        s1.grade = 'A';
+        s1.percentage = 85.5;
+        s1.isPassed = true;
+
+        // Creating second student object
+        Student s2 = new Student();
+
+        s2.rollNo = 102;
+        s2.name = "Rahul";
+        s2.age = 21;
+        s2.grade = 'B';
+        s2.percentage = 75.5;
+        s2.isPassed = true;
+
+        // Creating third student object
+        Student s3 = new Student();
+
+        s3.rollNo = 103;
+        s3.name = "Amit";
+        s3.age = 20;
+        s3.grade = 'C';
+        s3.percentage = 55.5;
+        s3.isPassed = true;
+
+        // Displaying student records
+        System.out.println("STUDENT RECORDS");
+        System.out.println("=========================");
+
+        s1.display();
+        s2.display();
+        s3.display();
+
+    }
+}
+
+
+Output:-
+STUDENT RECORDS
+=========================
+Roll No: 101
+Name: Sahil
+Age: 20
+Grade: A
+Percentage: 85.5
+Passed: true
+-------------------------
+Roll No: 102
+Name: Rahul
+Age: 21
+Grade: B
+Percentage: 75.5
+Passed: true
+-------------------------
+Roll No: 103
+Name: Amit
+Age: 20
+Grade: C
+Percentage: 55.5
+Passed: true
+-------------------------
