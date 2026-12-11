@@ -1,0 +1,36 @@
+##Demonstrate the difference between modifying a primitive variable and modifying an object reference.
+
+class Student {
+
+    int marks = 50;
+
+}
+
+public class Main {
+
+        // Modifying primitive variable
+        static void modifyPrimitive(int num) {
+            num = 100;
+        }
+
+        // Modifying object reference
+        static void modifyObject(Student s) {
+            s.marks = 100;
+        }
+
+        public static void main(String[] args) {
+
+            int num = 50;
+            Student obj = new Student();
+
+            modifyPrimitive(num);
+            modifyObject(obj);
+
+            System.out.println("Primitive Variable: " + num);
+            System.out.println("Object Variable: " + obj.marks);
+        }
+}
+
+Output:-
+Primitive Variable: 50
+Object Variable: 100
