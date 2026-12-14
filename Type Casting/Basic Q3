@@ -1,0 +1,21 @@
+//Convert a character into its ASCII/Unicode integer value.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter the character : ");
+        char ch = sc.next().charAt(0);
+        System.out.println("ASCII/Unicode integer value : "+ (int)ch);
+
+    }
+}
+
+Output:-
+Enter the character : A
+ASCII/Unicode integer value : 65
+
+Enter the character : S
+ASCII/Unicode integer value : 83
