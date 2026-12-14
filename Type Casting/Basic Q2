@@ -1,0 +1,16 @@
+//Convert a double into an integer.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        double d = 123;
+        int n = (int) d;
+
+        System.out.println("Integer : "+n);
+
+    }
+}
+
+Output:-
+Integer : 123
