@@ -1,0 +1,21 @@
+//Convert an integer into a character.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter the Number : ");
+        int n = sc.nextInt();
+        System.out.println("Corresponding alphabetic Character : "+ (char)n);
+
+    }
+}
+
+Output:-
+Enter the Number : 65
+ASCII/Unicode integer value : A
+
+Enter the Number : 100
+Corresponding alphabetic Character : d
