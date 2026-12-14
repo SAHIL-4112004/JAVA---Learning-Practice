@@ -1,0 +1,21 @@
+//Convert a float into a long.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter the float number : ");
+        float n = sc.nextFloat();
+        System.out.println("Corresponding long number : "+ (long)n);
+
+    }
+}
+
+Output:-
+Enter the float number : 12.3
+Corresponding long number : 12
+
+Enter the float number : 12.9
+Corresponding long number : 12
