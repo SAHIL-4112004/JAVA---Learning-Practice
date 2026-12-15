@@ -1,0 +1,24 @@
+//Convert a decimal string into a double.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a decimal string : ");
+        String s = sc.nextLine();
+
+        Double num = Double.parseDouble(s);
+
+        System.out.println("Corresponding Double : "+ num + " | type : "+ num.getClass().getSimpleName());
+
+    }
+}
+
+Output:-
+Enter a decimal string : 123.45
+Corresponding Double : 123.45 | type : Double
+
+Enter a decimal string : 4545.89
+Corresponding Double : 4545.89 | type : Double
