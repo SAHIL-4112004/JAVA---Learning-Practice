@@ -1,0 +1,24 @@
+//Convert a numeric string into an integer.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a numeric string : ");
+        String s = sc.nextLine();
+
+        Integer num = Integer.parseInt(s);
+
+        System.out.println("Corresponding integer : "+ num + " | type : "+ num.getClass().getSimpleName());
+
+    }
+}
+
+Output:-
+Enter a numeric string : 123
+Corresponding integer : 123 | type : Integer
+
+Enter a numeric string : 4554
+Corresponding integer : 4554 | type : Integer
