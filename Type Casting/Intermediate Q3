@@ -1,0 +1,41 @@
+//Convert an integer into a string using three different approaches.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+
+        System.out.print("Enter a Integer : ");
+        int n = sc.nextInt();
+
+
+
+        System.out.println("\nApproach 1 \nCorresponding String : "+ approach1(n) + " | type : "+ approach1(n).getClass().getSimpleName());
+        System.out.println("\nApproach 2 \nCorresponding String : "+ Integer.toString(n) + " | type : "+ Integer.toString(n).getClass().getSimpleName());
+        System.out.println("\nApproach 3 \nCorresponding String : "+ String.valueOf(n) + " | type : "+ String.valueOf(n).getClass().getSimpleName());
+
+    }
+
+    static String approach1(int num){
+        StringBuilder str = new StringBuilder();
+        while(num > 0){
+            str.append(num%10);
+            num /= 10;
+        }
+        return str.reverse().toString();
+    }
+
+}
+
+Output:- 
+Enter a Integer : 123
+
+Approach 1 
+Corresponding String : 123 | type : String
+
+Approach 2 
+Corresponding String : 123 | type : String
+
+Approach 3 
+Corresponding String : 123 | type : String
