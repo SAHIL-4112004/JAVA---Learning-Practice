@@ -1,0 +1,26 @@
+//Take two integers and calculate their average without losing decimal precision.
+
+public class Main {
+
+    public static void main(String[] args) {
+
+        Scanner sc = new Scanner(System.in);
+        System.out.print("Enter first number : ");
+        double first = sc.nextDouble();
+        System.out.print("Enter second number : ");
+        double second = sc.nextDouble();
+
+        double avg = (first+second)/2.0;
+
+        System.out.println("The Average of two number : "+avg);
+
+    }
+
+Output:-
+Enter first number : 12.99
+Enter second number : 10.11
+The Average of two number : 11.55
+
+Enter first number : 10.999
+Enter second number : 10
+The Average of two number : 10.499500000000001
